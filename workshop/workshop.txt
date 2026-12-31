@@ -1,0 +1,72 @@
+version=1
+id=
+title=LX Yo Te Llevo Split-Screen + Gamepad [B42]
+description=[h1]LX Yo Te Llevo Split-Screen + Gamepad[/h1]
+description=Splitscreen / split screen / local couch co-op support for Yo Te Llevo (carry a teammate with wounded legs on your shoulders) in Project Zomboid Build 42 (B42), with a controller each.
+description=Yo Te Llevo only starts on an online server. Here it also works in a local game, and either of you can carry the other.
+description=
+description=[h2]What it does[/h2]
+description=[list]
+description=[*][b]Offer with X[/b] - Stand next to a friend with a leg or foot wound, press X and choose to carry them.
+description=[*][b]The question shows on their half[/b] - A accepts, B declines. It closes by itself after 20 seconds and gives the controller back.
+description=[*][b]B to put them down[/b] - Either of you can press it, with the button hint on each half of the screen.
+description=[*][b]The right stick is safe[/b] - In the original, brushing it counts as aiming and drops your friend.
+description=[*][b]No climbing with a friend on top[/b] - Next to a window or a fence, B still means put them down.
+description=[*][b]Pausing does not break the animation[/b] - Lifting and lowering wait for you.
+description=[*][b]Light[/b] - In split-screen nothing runs while nobody is being carried or asked.
+description=[*][b]Nothing of Yo Te Llevo is redistributed[/b] - Its files are read from your installed copy, patched in memory and run from there.
+description=[/list]
+description=[b]Requires:[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3862112484]Yo Te Llevo[/url]
+description=[b]Load it AFTER[/b] Yo Te Llevo.
+description=[b]Install:[/b] Subscribe, then enable both under Mods in the main menu.
+description=[b]First release:[/b] tested outside the game with simulated controllers. If something looks wrong in your game, please report it on GitHub.
+description=[b]License:[/b] CC0 1.0 - public domain.
+description=[b]Full details:[/b] [url=https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_YoTeLlevo]GitHub[/url]
+description=
+description=[hr][/hr]
+description=[h2]Español[/h2]
+description=Yo Te Llevo (cargar al hombro a un compañero herido en las piernas) en pantalla dividida (splitscreen, pantalla partida, coop local de sillón) para Project Zomboid Build 42 (B42), con un mando cada uno.
+description=Yo Te Llevo solo arranca en un servidor online. Acá funciona también en una partida local, y cualquiera de los dos puede cargar al otro.
+description=
+description=[h2]Qué hace[/h2]
+description=[list]
+description=[*][b]Ofrecerse con X[/b] - Parate al lado de tu amigo con una herida en las piernas o los pies, apretá X y elegí cargarlo.
+description=[*][b]La pregunta sale en su mitad[/b] - A acepta, B rechaza. A los 20 segundos se cierra sola y devuelve el mando.
+description=[*][b]B para bajarlo[/b] - Lo puede apretar cualquiera de los dos, con el aviso del botón en cada mitad.
+description=[*][b]El stick derecho no molesta[/b] - En el original, rozarlo cuenta como apuntar y baja a tu amigo.
+description=[*][b]Sin trepar con el otro encima[/b] - Al lado de una ventana o una cerca, B sigue siendo bajarlo.
+description=[*][b]La pausa no corta la animación[/b] - Levantar y bajar te esperan.
+description=[*][b]Liviano[/b] - En pantalla dividida, sin nadie cargado ni pedidos abiertos no trabaja.
+description=[*][b]No se redistribuye nada de Yo Te Llevo[/b] - Sus archivos se leen de tu copia instalada, se parchean en memoria y se ejecutan desde ahí.
+description=[/list]
+description=[b]Requiere:[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3862112484]Yo Te Llevo[/url]
+description=[b]Cargá este DESPUÉS de[/b] Yo Te Llevo.
+description=[b]Instalación:[/b] Suscribite y activá los dos en Mods, en el menú principal.
+description=[b]Primera versión:[/b] probada fuera del juego con mandos simulados. Si algo anda mal en tu partida, avisá en GitHub.
+description=[b]Licencia:[/b] CC0 1.0 - dominio público.
+description=[b]Detalle completo:[/b] [url=https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_YoTeLlevo]GitHub[/url]
+description=
+description=[hr][/hr]
+description=[h2]Русский[/h2]
+description=Поддержка разделённого экрана (splitscreen, локальный кооп) и геймпадов для Yo Te Llevo (нести на плечах товарища с ранеными ногами) в Project Zomboid Build 42 (B42).
+description=Yo Te Llevo работает только на сервере. Здесь он работает и в локальной игре, и любой из игроков может нести другого.
+description=
+description=[h2]Что делает[/h2]
+description=[list]
+description=[*][b]Предложить помощь: X[/b] - Встаньте рядом с раненым, нажмите X и выберите, что хотите его нести.
+description=[*][b]Вопрос на его половине экрана[/b] - A - согласиться, B - отказаться.
+description=[*][b]Опустить: B[/b] - Может нажать любой из двоих.
+description=[*][b]Правый стик не мешает[/b] - В оригинале его касание опускает товарища.
+description=[*][b]Файлы Yo Te Llevo не распространяются[/b] - Они читаются из вашей копии и изменяются в памяти.
+description=[/list]
+description=[b]Требует:[/b] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3862112484]Yo Te Llevo[/url]
+description=[b]Загружать ПОСЛЕ[/b] Yo Te Llevo.
+description=[b]Установка:[/b] Подпишитесь и включите оба мода.
+description=[b]Первая версия:[/b] об ошибках пишите на GitHub.
+description=[b]Лицензия:[/b] CC0 1.0.
+description=[b]Подробности:[/b] [url=https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_YoTeLlevo]GitHub[/url]
+description=
+description=[hr][/hr]
+description=[b]If these mods made your co-op run work, you can buy me a coffee:[/b] [url=https://ko-fi.com/litoxperaloca]ko-fi.com/litoxperaloca[/url]
+tags=Build 42;Multiplayer;Misc
+visibility=public
