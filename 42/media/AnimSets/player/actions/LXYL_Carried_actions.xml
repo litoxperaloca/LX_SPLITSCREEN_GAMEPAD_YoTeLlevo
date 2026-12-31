@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- En andas: vendarse, comer o cualquier otra accion no cambia la pose. Igual que AC_CarriedTurn_turning del original. -->
+<animNode>
+	<m_Name>LXYL_Carried_actions</m_Name>
+	<m_ConditionPriority>100</m_ConditionPriority>
+	<m_AnimName>AC_CarriedIdle</m_AnimName>
+	<m_BlendTime>0.10</m_BlendTime>
+	<m_SpeedScale>1.00</m_SpeedScale>
+	<m_maxTorsoTwist>0.00</m_maxTorsoTwist>
+	<m_useDeferedRotation>false</m_useDeferedRotation>
+	<m_SyncTrackingEnabled>false</m_SyncTrackingEnabled>
+	<m_SubStateBoneWeights>
+		<boneName>Bip01_Prop2</boneName>
+		<weight>0.00</weight>
+	</m_SubStateBoneWeights>
+	<m_Conditions>
+		<m_Name>AC_Role</m_Name>
+		<m_Type>STRING</m_Type>
+		<m_Value>carried</m_Value>
+	</m_Conditions>
+</animNode>

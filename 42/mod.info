@@ -1,0 +1,10 @@
+name=LX Yo Te Llevo Split-Screen + Gamepad [B42]
+id=LX_SPLITSCREEN_GAMEPAD_YoTeLlevo
+author=litoxperaloca
+description=[EN] Yo Te Llevo (carry a teammate with wounded legs) for two players on one PC, with a controller each. The original only works on an online server; this makes it work in local split-screen, whoever carries whom. Press X next to a teammate with a wounded leg to offer; the question shows on their half of the screen, A accepts and B declines. While carrying, B puts them down or asks to be put down, with the button hint on each half. Touching the right stick no longer drops your teammate, and the one being carried can bandage or eat without breaking the pose. It only works while somebody is being carried or has been asked. Nothing of Yo Te Llevo is redistributed: its files are read from your installed copy and patched in memory. If an update changes a snippet, that patch is skipped and you are told on screen. Must load AFTER it.
+description=<LINE>
+description=[ES] Yo Te Llevo (cargar al hombro a un compañero herido en las piernas) para dos jugadores en la misma PC, con un mando cada uno. El original solo anda en un servidor online; con este anda en pantalla partida local, y cualquiera puede cargar al otro. X al lado de un compañero con una pierna herida para ofrecerte; la pregunta sale en su mitad de la pantalla, A acepta y B rechaza. Mientras lo cargás, B lo baja o pide que te baje, con el aviso del botón en cada mitad. Rozar el stick derecho ya no baja al compañero, y el cargado puede vendarse o comer sin romper la pose. Solo trabaja mientras alguien va cargado o hay un pedido abierto. No se redistribuye nada de Yo Te Llevo: sus archivos se leen de tu copia instalada y se parchean en memoria. Si una actualización cambia un fragmento, ese parche se omite y se avisa en pantalla. Debe cargar DESPUÉS.
+modversion=0.1.0
+versionMin=42.23
+require=\AyudarCompanero
+loadModAfter=\AyudarCompanero
