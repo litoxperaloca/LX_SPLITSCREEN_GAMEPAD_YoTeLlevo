@@ -1,63 +1,140 @@
-# LX Yo Te Llevo Split-Screen + Gamepad [B42]
+<p align="center"><a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_YoTeLlevo"><img src=".github/img/portada.en.jpg" alt="Yo Te Llevo Split. Leg wound? Get on my shoulder." width="100%"></a></p>
 
-![LX Yo Te Llevo Split-Screen + Gamepad](42/poster.png)
+<p align="center">
+  <a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_YoTeLlevo/archive/refs/heads/main.zip"><img src=".github/img/b-zip.en.svg" alt="Download ZIP"></a>
+  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3862112484"><img src=".github/img/b-orig.en.svg" alt="Original mod"></a>
+  <a href="#mods"><img src=".github/img/b-todos.en.svg" alt="All LX mods"></a>
+</p>
 
-`Project Zomboid B42.23+` · `v0.1.0` · `CC0`
+<div align="center">
 
-[English](#english) · [Español](#español)
+**English** · [Español](README.es.md) · [Русский](README.ru.md)
 
-## English
+`Project Zomboid B42.23+` · `v0.1.0` · `CC0` · [What's new](CHANGELOG.md)
 
-[Yo Te Llevo](https://steamcommunity.com/sharedfiles/filedetails/?id=3862112484) (carry a teammate with wounded legs on your shoulders) for two players on one PC, with a controller each. The original only starts on an online server. It needs that mod enabled and must load after it.
+</div>
+
+# LX Yo Te Llevo Split-Screen + Gamepad
+
+[Yo Te Llevo](https://steamcommunity.com/sharedfiles/filedetails/?id=3862112484) lets you carry a teammate with wounded legs on your shoulders, but it only starts on an online server. Here it also works in a local game, with a controller each.
+
+<table>
+  <tr>
+    <td width="33%" valign="top">X to offer. Your friend gets the question on their half.</td>
+    <td width="33%" valign="top">Either of you can carry the other, and B puts them down.</td>
+    <td width="33%" valign="top">While the other stands still, whoever is carried can bandage or eat.</td>
+  </tr>
+</table>
+
+> [!NOTE]
+> **Early version.** Tested only outside the game so far, with its own Lua engine, two simulated controllers and stand-in characters. It still needs a real game, above all the animations and the pose while the carried player bandages.
+
+<h3><img src=".github/img/t-hace.en.svg" alt="What it does" width="100%"></h3>
+
+- **Offer with X.** Stand next to a friend with a leg or foot wound, press X and choose to carry them.
+- **The question shows on their half.** A accepts, B declines. It closes by itself after 20 seconds and gives the controller back.
+- **B to put them down.** Either of you can press it, with the button hint on each half of the screen.
+- **The right stick is safe.** In the original, brushing it counts as aiming and drops your friend.
+- **No climbing with a friend on top.** Next to a window or a fence, B still means put them down.
+- **Pausing does not break the animation.** Lifting and lowering wait for you.
+- **Light.** In split-screen nothing runs while nobody is being carried or asked.
+- **Nothing of Yo Te Llevo is redistributed.** Its files are read from your installed copy, patched in memory and run from there. If an update changes a snippet, that patch is skipped and you are told on screen when the game starts.
+
+<h3><img src=".github/img/t-mando.en.svg" alt="On the gamepad" width="100%"></h3>
 
 | Who | What to do |
 |---|---|
-| The helper | Stand next to the wounded player, press X and choose **Carry on your shoulders**. |
-| The wounded player | The question shows on their half of the screen: A accepts, B declines. It closes by itself after 20 seconds. |
-| Whoever carries | Walk or run. B puts them down. |
-| Whoever is carried | B asks to be put down. Y opens their inventory. |
+| The helper | Stand next to the wounded player, press <kbd>X</kbd> and choose **Carry on your shoulders**. |
+| The wounded player | The question shows on their half of the screen: <kbd>A</kbd> accepts, <kbd>B</kbd> declines. It closes by itself after 20 seconds. |
+| Whoever carries | Walk or run. <kbd>B</kbd> puts them down. |
+| Whoever is carried | <kbd>B</kbd> asks to be put down. <kbd>Y</kbd> opens their inventory: they can bandage or eat while the other stands still. |
 
-The option only shows when the other player has a leg or foot wound. With keyboard and mouse use right-click; there, aiming also puts them down, like in the original.
+The option only shows when the other player has a leg or foot wound. With keyboard and mouse use right-click; there, aiming also puts them down, like in the original. You let go by yourselves if either falls, dies or gets into a vehicle.
 
-Nothing of the original is redistributed: its files are read from your installed copy and patched in memory. If an update changes a snippet, that patch is skipped and you are told on screen when the game starts. So far it was only tested outside the game, with its own Lua engine and two simulated controllers.
+<h3><img src=".github/img/t-instalar.en.svg" alt="Installing" width="100%"></h3>
 
-## Español
+**Needs:** [Yo Te Llevo](https://steamcommunity.com/sharedfiles/filedetails/?id=3862112484).
 
-Parche de [Yo Te Llevo](https://steamcommunity.com/sharedfiles/filedetails/?id=3862112484) (cargar al hombro a un compañero herido en las piernas) para dos jugadores en la misma PC, con un mando cada uno. El original solo arranca en un servidor online. Necesita ese mod activo y va después de él. No se redistribuye nada del original: sus archivos se leen de tu copia instalada y se parchean en memoria. Si una actualización cambia un fragmento, ese parche se omite y se avisa en pantalla al empezar la partida.
+1. **Get the ZIP.** It is not on Steam yet: [download it here](https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_YoTeLlevo/archive/refs/heads/main.zip), unzip it and copy the folder to your mods, as explained below. On Steam, subscribe to [Yo Te Llevo](https://steamcommunity.com/sharedfiles/filedetails/?id=3862112484).
+2. **Put LX below.** Under **Mods** in the main menu, enable them all and keep this one after Yo Te Llevo. `mod.info` already declares it. Enabling it once covers every player. Saves keep their own list: change it there too.
 
-### Con mando
+<details>
+<summary><b>Installing by hand</b></summary>
 
-| Quién | Qué hacer |
-|---|---|
-| El que ayuda | Pararse al lado del herido, X y elegir **Cargar al hombro**. |
-| El herido | Le sale la pregunta en su mitad de la pantalla: A acepta, B rechaza. A los 20 segundos se cierra sola. |
-| El que carga | Caminar o correr. B lo baja. |
-| El cargado | B pide que lo baje. Y abre su inventario: puede vendarse o comer mientras el otro está quieto. |
+1. Download [the ZIP](https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_YoTeLlevo/archive/refs/heads/main.zip) and unzip it.
+2. Rename the folder `LX_SPLITSCREEN_GAMEPAD_YoTeLlevo-main` to `LX_SPLITSCREEN_GAMEPAD_YoTeLlevo` and copy it into your mods folder:
+   - Windows: `C:\Users\<you>\Zomboid\mods\`
+   - Linux: `~/Zomboid/mods/`
+   - macOS: `~/Library/Application Support/Zomboid/mods/`
+3. The result must be `...\Zomboid\mods\LX_SPLITSCREEN_GAMEPAD_YoTeLlevo\42\mod.info`. Start the game, open **Mods** and enable it.
 
-La opción aparece solo si el otro tiene una herida en las piernas o los pies. Con teclado y mouse es igual, con clic derecho; ahí apuntar también lo baja, como en el original.
+</details>
 
-Se sueltan solos si alguno se cae, muere o sube a un vehículo.
+### Known limits
 
-### Cómo está hecho
+- If whoever carries climbs a window or a fence with the keyboard, the carried player goes over with them.
+- To use it online it must be on the server and on every PC, like the original. Not tested on a real server.
 
-- `42/media/lua/**/AyudarCompanero/*.lua`: parches de texto sobre los archivos del original. Los genera `_claude_work/scripts/gen_yotellevo_split.py`; no se editan a mano.
-- `LXYL_Core.lua`: lo que falta sin servidor. Quién es cada jugador, cómo se hablan los dos lados en la misma PC, un reloj que se detiene en pausa y cuándo trabaja cada parte.
-- `LXYL_Pad.lua`: la pregunta y los avisos de botones en cada mitad.
-- `AnimSets/player/actions/LXYL_*.xml`: la pose no cambia mientras alguno hace otra acción. Usan las animaciones del original.
-- `LXYL_Patch.lua`, `LXYL_Notice.lua` y `LXYL_Target.lua` también son generados.
-- `workshop/`: lo que se publica en Steam (ver su README).
+<a name="mods"></a>
 
-### Probar
+<h3><img src=".github/img/t-suite.en.svg" alt="More mods for two" width="100%"></h3>
 
-Desde `_claude_work`:
+**Mods ask for “the player”. Player 1 always answers.** Split-screen is the mode that carries the most bugs in stable B42, and the mods worth playing with are built for singleplayer or online. On a gamepad it is worse: the new aiming will not even let you shoot a zombie on the ground. The LX mods close that gap. Each one stands alone: install only what you need.
 
-    python scripts/gen_yotellevo_split.py
-    bash scripts/test_yotellevo_split.sh
+<p align="center">
+<a href="https://github.com/litoxperaloca/LX_SplitAim"><img src=".github/img/m-split-aim.jpg" alt="Split Aim. Hit the one crawling at your feet again." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_BanditsSplit"><img src=".github/img/m-bandits-split.jpg" alt="Bandits Split. Bandits finally know there are two of you." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_Extraction_mode_Splitscreen_gamepad"><img src=".github/img/m-extraction.jpg" alt="Extraction Mode. Two go in. Two come out." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_ALifeSplit"><img src=".github/img/m-a-life-split.jpg" alt="A-Life Split. NPCs see both of you. And act on it." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_CoopFixes"><img src=".github/img/m-coop-fixes.jpg" alt="Co-op Fixes. The one to install first." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_HeliPackSplit"><img src=".github/img/m-heli-pack.jpg" alt="Heli Pack Split. Player 2 gets to fly too." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_JOYRIDE"><img src=".github/img/m-joyride.jpg" alt="Joyride Split. One drives. The other shoots from the roof." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_CONTEXTMENU_BUILDING"><img src=".github/img/m-quick-build.jpg" alt="Quick Build. Build without opening the giant window." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_WELCOME_PACKAGE"><img src=".github/img/m-starter-kit.jpg" alt="Starter Kit. Shotgun, machete and backpack from minute one." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_SKILLS_IMPROVE"><img src=".github/img/m-skills-boost.jpg" alt="Skills Boost. Start fighting, not grinding." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_NextGenNPCSplit"><img src=".github/img/m-nextgen-npc.jpg" alt="NextGen NPC Split. Amy cooks for both of you." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_ReviveFriend"><img src=".github/img/m-revive-friend.jpg" alt="Revive Friend Split. One button to get your friend back up." width="15%"></a>
+<img src=".github/img/m-yo-te-llevo-aca.jpg" alt="Yo Te Llevo Split. Leg wound? Get on my shoulder." width="15%">
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_LAST_HOSPITAL"><img src=".github/img/m-last-hospital.jpg" alt="Last Hospital Split. One story, told to both of you." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_TheodoreSplit"><img src=".github/img/m-theodore.jpg" alt="Theodore Split. Your son finally sees both of you." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_NPCBasesSplit"><img src=".github/img/m-npc-bases.jpg" alt="NPC Bases Split. The map keeps filling up as you travel." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_HydeCoSplit"><img src=".github/img/m-underground.jpg" alt="Knox Underground Split. Go down together. One mask each." width="15%"></a>
+<a href="https://github.com/litoxperaloca/LX_SPLITSCREEN_TEXTURE_OPTIMIZER"><img src=".github/img/m-texture-optimizer.jpg" alt="Texture Optimizer. A car shows up and the screen doesn’t freeze." width="15%"></a>
+</p>
 
-La segunda tarda unos 6 minutos. Corre también el original sin parches y verifica que cada error se reproduzca. `tests/yotellevo_perf_bench.lua` mide las llamadas al motor por cuadro.
+<details>
+<summary><b>What each one does</b></summary>
 
-### Límites
+- [LX Split Aim](https://github.com/litoxperaloca/LX_SplitAim). Hit the one crawling at your feet again.
+- [LX Bandits Split-Screen Fix](https://github.com/litoxperaloca/LX_BanditsSplit). Bandits finally know there are two of you.
+- [LX Extraction Mode Split-Screen + Gamepad](https://github.com/litoxperaloca/LX_Extraction_mode_Splitscreen_gamepad). Two go in. Two come out.
+- [LX A-Life Split-Screen Fix](https://github.com/litoxperaloca/LX_ALifeSplit). NPCs see both of you. And act on it.
+- [LX Coop Fixes](https://github.com/litoxperaloca/LX_CoopFixes). The one to install first.
+- [LX Heli Pack Split-Screen Fix](https://github.com/litoxperaloca/LX_HeliPackSplit). Player 2 gets to fly too.
+- [LX Joyride Split-Screen + Gamepad](https://github.com/litoxperaloca/LX_SPLITSCREEN_JOYRIDE). One drives. The other shoots from the roof.
+- [LX Split-Screen Quick Build](https://github.com/litoxperaloca/LX_SPLITSCREEN_CONTEXTMENU_BUILDING). Build without opening the giant window.
+- [LX Split-Screen Welcome Package](https://github.com/litoxperaloca/LX_SPLITSCREEN_WELCOME_PACKAGE). Shotgun, machete and backpack from minute one.
+- [LX Split-Screen Skills Boost](https://github.com/litoxperaloca/LX_SPLITSCREEN_SKILLS_IMPROVE). Start fighting, not grinding.
+- [LX NextGen NPC Split-Screen + Gamepad](https://github.com/litoxperaloca/LX_NextGenNPCSplit). Amy cooks for both of you.
+- [LX Revive Friend Split-Screen + Gamepad](https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_ReviveFriend). One button to get your friend back up.
+- [LX Last Hospital Split-Screen + Gamepad](https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_LAST_HOSPITAL). One story, told to both of you.
+- [LX Theodore Split-Screen Fix](https://github.com/litoxperaloca/LX_TheodoreSplit). Your son finally sees both of you.
+- [LX NPC Bases Split-Screen Fix](https://github.com/litoxperaloca/LX_NPCBasesSplit). The map keeps filling up as you travel.
+- [LX HydeCo Underground Split-Screen Fix](https://github.com/litoxperaloca/LX_HydeCoSplit). Go down together. One mask each.
+- [LX Split-Screen Texture Optimizer](https://github.com/litoxperaloca/LX_SPLITSCREEN_TEXTURE_OPTIMIZER). A car shows up and the screen doesn’t freeze.
 
-- Probado solo fuera del juego, con su motor de Lua, dos mandos simulados y personajes de mentira. Falta verlo en partida, sobre todo las animaciones y la pose mientras el cargado se venda.
-- Si el que carga trepa una ventana o una cerca con el teclado, el cargado pasa con él.
-- Para usarlo online tiene que estar en el servidor y en todas las PC, igual que el original. No se probó en un servidor de verdad.
+</details>
+
+Found a bug? [Tell me here](https://github.com/litoxperaloca/LX_SPLITSCREEN_GAMEPAD_YoTeLlevo/issues) and attach the end of your `console.txt` file.
+
+If these mods made your co-op run work, you can buy me a coffee.
+
+<a href="https://ko-fi.com/T2O829VMQJ"><img src=".github/img/b-cafe.en.svg" alt="Buy me a coffee"></a>
+
+### License
+
+**CC0 1.0 Universal**, public domain. Do whatever you want with it: copy it, change it, put it in a modpack, publish it, sell it. No permission needed, no credit required (though it is always welcome). See [`LICENSE`](LICENSE).
+
+How it is built, for anyone reading the code: [in Spanish](README.es.md).
+
+<p align="center"><sub>Mods made by <a href="https://github.com/litoxperaloca">litoxperaloca</a>, not affiliated with The Indie Stone. Project Zomboid is theirs, and each original mod belongs to its author.</sub></p>
